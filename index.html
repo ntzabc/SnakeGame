@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>贪吃蛇 🐍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🐍 贪吃蛇</h1>
+      <div id="feature-badge" class="badge"></div>
+    </header>
+
+    <div id="score-board">
+      <div class="score-item">
+        <span class="label">得分</span>
+        <span id="score">0</span>
+      </div>
+      <div class="score-item">
+        <span class="label">最高分</span>
+        <span id="best-score">0</span>
+      </div>
+      <div class="score-item">
+        <span class="label">等级</span>
+        <span id="level">1</span>
+      </div>
+    </div>
+
+    <div id="canvas-wrapper">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      <div id="overlay" class="overlay">
+        <div id="overlay-content">
+          <h2 id="overlay-title">贪吃蛇</h2>
+          <p id="overlay-msg">使用方向键或 WASD 控制蛇的移动</p>
+          <button id="start-btn">开始游戏</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <div class="ctrl-row">
+        <button class="ctrl-btn" id="btn-up">▲</button>
+      </div>
+      <div class="ctrl-row">
+        <button class="ctrl-btn" id="btn-left">◀</button>
+        <button class="ctrl-btn" id="btn-down">▼</button>
+        <button class="ctrl-btn" id="btn-right">▶</button>
+      </div>
+    </div>
+
+    <div id="feature-panel">
+      <h3>🎮 当前功能</h3>
+      <ul id="feature-list"></ul>
+    </div>
+
+    <footer>
+      <p id="version-info"></p>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
